@@ -1,13 +1,13 @@
 {
-"run_ts": "2026-12-03T03:30:14Z",
+"run_ts": "2026-12-04T05:00:14Z",
 "fx": {
-"rate": 24.337,
-"date": "2026-12-02"
+"rate": 24.331,
+"date": "2026-12-03"
 },
 "rows": [
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "starbike",
 "status": "ok",
@@ -17,15 +17,15 @@
 "currency": "EUR",
 "price_eur": 222.9,
 "price_eur_net": 187.31,
-"price_czk_net": 4559,
+"price_czk_net": 4557,
 "vat": 0.19,
 "availability": "preorder",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "starbike",
 "status": "not_found",
@@ -42,8 +42,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "starbike",
 "status": "ok",
@@ -53,15 +53,15 @@
 "currency": "EUR",
 "price_eur": 112.9,
 "price_eur_net": 94.87,
-"price_czk_net": 2309,
+"price_czk_net": 2308,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "starbike",
 "status": "ok",
@@ -71,15 +71,15 @@
 "currency": "EUR",
 "price_eur": 137.9,
 "price_eur_net": 115.88,
-"price_czk_net": 2820,
+"price_czk_net": 2819,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "starbike",
 "status": "not_found",
@@ -96,8 +96,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "starbike",
 "status": "not_found",
@@ -114,8 +114,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "starbike",
 "status": "ok",
@@ -132,8 +132,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -143,15 +143,15 @@
 "currency": "EUR",
 "price_eur": 1196.9,
 "price_eur_net": 1005.8,
-"price_czk_net": 24478,
+"price_czk_net": 24472,
 "vat": 0.19,
 "availability": "preorder",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "starbike",
 "status": "ok",
@@ -161,15 +161,15 @@
 "currency": "EUR",
 "price_eur": 368.9,
 "price_eur_net": 310.0,
-"price_czk_net": 7544,
+"price_czk_net": 7543,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "starbike",
 "status": "ok",
@@ -179,33 +179,33 @@
 "currency": "EUR",
 "price_eur": 334.9,
 "price_eur_net": 281.43,
-"price_czk_net": 6849,
+"price_czk_net": 6847,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "starbike",
 "status": "ok",
 "title": "Shimano Ultegra FD-R8150 Di2 front derailleur 2/12-speed braze-on 50-54T",
 "url": "https://www.starbike.com/en/shimano-ultegra-fd-r8150-di2-front-derailleur-212-speed-braze-on-50-54t/",
-"price_local": 185.9,
+"price_local": 191.9,
 "currency": "EUR",
-"price_eur": 185.9,
-"price_eur_net": 156.22,
-"price_czk_net": 3802,
+"price_eur": 191.9,
+"price_eur_net": 161.26,
+"price_czk_net": 3924,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "starbike",
 "status": "ok",
@@ -215,15 +215,15 @@
 "currency": "EUR",
 "price_eur": 227.9,
 "price_eur_net": 191.51,
-"price_czk_net": 4661,
+"price_czk_net": 4660,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "starbike",
 "status": "ok",
@@ -233,15 +233,15 @@
 "currency": "EUR",
 "price_eur": 903.9,
 "price_eur_net": 759.58,
-"price_czk_net": 18486,
+"price_czk_net": 18481,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "starbike",
 "status": "not_found",
@@ -258,8 +258,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "starbike",
 "status": "ok",
@@ -276,8 +276,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -287,15 +287,15 @@
 "currency": "EUR",
 "price_eur": 1542.89,
 "price_eur_net": 1296.55,
-"price_czk_net": 31554,
+"price_czk_net": 31546,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "starbike",
 "status": "ok",
@@ -305,15 +305,15 @@
 "currency": "EUR",
 "price_eur": 2058.9,
 "price_eur_net": 1730.17,
-"price_czk_net": 42107,
+"price_czk_net": 42097,
 "vat": 0.19,
 "availability": "preorder",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "starbike",
 "status": "ok",
@@ -323,15 +323,15 @@
 "currency": "EUR",
 "price_eur": 511.9,
 "price_eur_net": 430.17,
-"price_czk_net": 10469,
+"price_czk_net": 10466,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "starbike",
 "status": "ok",
@@ -341,15 +341,15 @@
 "currency": "EUR",
 "price_eur": 694.9,
 "price_eur_net": 583.95,
-"price_czk_net": 14212,
+"price_czk_net": 14208,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "starbike",
 "status": "ok",
@@ -359,15 +359,15 @@
 "currency": "EUR",
 "price_eur": 341.9,
 "price_eur_net": 287.31,
-"price_czk_net": 6992,
+"price_czk_net": 6991,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "starbike",
 "status": "ok",
@@ -377,15 +377,15 @@
 "currency": "EUR",
 "price_eur": 473.91,
 "price_eur_net": 398.24,
-"price_czk_net": 9692,
+"price_czk_net": 9690,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "starbike",
 "status": "ok",
@@ -395,15 +395,15 @@
 "currency": "EUR",
 "price_eur": 1088.9,
 "price_eur_net": 915.04,
-"price_czk_net": 22269,
+"price_czk_net": 22264,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "starbike",
 "status": "ok",
@@ -413,15 +413,15 @@
 "currency": "EUR",
 "price_eur": 271.9,
 "price_eur_net": 228.49,
-"price_czk_net": 5561,
+"price_czk_net": 5559,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "starbike",
 "status": "ok",
@@ -438,8 +438,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -449,15 +449,15 @@
 "currency": "EUR",
 "price_eur": 2676.91,
 "price_eur_net": 2249.5,
-"price_czk_net": 54746,
+"price_czk_net": 54733,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -474,8 +474,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "starbike",
 "status": "ok",
@@ -485,15 +485,15 @@
 "currency": "EUR",
 "price_eur": 150.9,
 "price_eur_net": 126.81,
-"price_czk_net": 3086,
+"price_czk_net": 3085,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "starbike",
 "status": "ok",
@@ -510,8 +510,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "starbike",
 "status": "ok",
@@ -528,8 +528,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "starbike",
 "status": "ok",
@@ -546,8 +546,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "starbike",
 "status": "not_found",
@@ -564,8 +564,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -582,8 +582,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -593,15 +593,15 @@
 "currency": "EUR",
 "price_eur": 1311.9,
 "price_eur_net": 1102.44,
-"price_czk_net": 26830,
+"price_czk_net": 26823,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -618,8 +618,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "starbike",
 "status": "not_found",
@@ -636,8 +636,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -654,8 +654,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -665,33 +665,33 @@
 "currency": "EUR",
 "price_eur": 1311.9,
 "price_eur_net": 1102.44,
-"price_czk_net": 26830,
+"price_czk_net": 26823,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "starbike",
 "status": "ok",
 "title": "SRAM Rival Mullet eTap AXS 1/12-speed Road Wide groupset disc",
 "url": "https://www.starbike.com/en/sram-rival-mullet-etap-axs-1-12-speed-road-wide-groupset-disc/",
-"price_local": 1312.57,
+"price_local": 1322.09,
 "currency": "EUR",
-"price_eur": 1312.57,
-"price_eur_net": 1103.0,
-"price_czk_net": 26844,
+"price_eur": 1322.09,
+"price_eur_net": 1111.0,
+"price_czk_net": 27032,
 "vat": 0.19,
 "availability": "preorder",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "starbike",
 "status": "not_found",
@@ -708,8 +708,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bike-components",
 "status": "ok",
@@ -719,15 +719,15 @@
 "currency": "EUR",
 "price_eur": 319.0,
 "price_eur_net": 268.07,
-"price_czk_net": 6524,
+"price_czk_net": 6522,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -737,15 +737,15 @@
 "currency": "EUR",
 "price_eur": 157.99,
 "price_eur_net": 132.76,
-"price_czk_net": 3231,
+"price_czk_net": 3230,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -755,33 +755,33 @@
 "currency": "EUR",
 "price_eur": 76.99,
 "price_eur_net": 64.7,
-"price_czk_net": 1575,
+"price_czk_net": 1574,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bike-components",
 "status": "ok",
 "title": "Shimano 105 FC-R7100 Hollowtech II Crankset",
 "url": "https://www.bike-components.com/en-eu/p/105-fc-r7100-hollowtech-ii-crankset-88622",
-"price_local": 128.99,
+"price_local": 129.99,
 "currency": "EUR",
-"price_eur": 128.99,
-"price_eur_net": 108.39,
-"price_czk_net": 2638,
+"price_eur": 129.99,
+"price_eur_net": 109.24,
+"price_czk_net": 2658,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -798,8 +798,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bike-components",
 "status": "ok",
@@ -816,8 +816,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bike-components",
 "status": "ok",
@@ -834,8 +834,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -852,8 +852,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bike-components",
 "status": "ok",
@@ -863,15 +863,15 @@
 "currency": "EUR",
 "price_eur": 539.0,
 "price_eur_net": 452.94,
-"price_czk_net": 11023,
+"price_czk_net": 11020,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -881,15 +881,15 @@
 "currency": "EUR",
 "price_eur": 269.0,
 "price_eur_net": 226.05,
-"price_czk_net": 5501,
+"price_czk_net": 5500,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -899,33 +899,33 @@
 "currency": "EUR",
 "price_eur": 172.99,
 "price_eur_net": 145.37,
-"price_czk_net": 3538,
+"price_czk_net": 3537,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bike-components",
 "status": "ok",
 "title": "Shimano Ultegra FC-R8100 Hollowtech II Crankset",
 "url": "https://www.bike-components.com/en-eu/p/ultegra-fc-r8100-hollowtech-ii-crankset-84397",
-"price_local": 216.99,
+"price_local": 224.99,
 "currency": "EUR",
-"price_eur": 216.99,
-"price_eur_net": 182.34,
-"price_czk_net": 4438,
+"price_eur": 224.99,
+"price_eur_net": 189.07,
+"price_czk_net": 4600,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -935,15 +935,15 @@
 "currency": "EUR",
 "price_eur": 639.0,
 "price_eur_net": 536.97,
-"price_czk_net": 13068,
+"price_czk_net": 13065,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bike-components",
 "status": "ok",
@@ -953,15 +953,15 @@
 "currency": "EUR",
 "price_eur": 136.99,
 "price_eur_net": 115.12,
-"price_czk_net": 2802,
+"price_czk_net": 2801,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bike-components",
 "status": "ok",
@@ -978,8 +978,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -989,15 +989,15 @@
 "currency": "EUR",
 "price_eur": 1780.0,
 "price_eur_net": 1495.8,
-"price_czk_net": 36403,
+"price_czk_net": 36394,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1007,15 +1007,15 @@
 "currency": "EUR",
 "price_eur": 2410.0,
 "price_eur_net": 2025.21,
-"price_czk_net": 49288,
+"price_czk_net": 49275,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "ověřit variantu; vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1025,15 +1025,15 @@
 "currency": "EUR",
 "price_eur": 819.0,
 "price_eur_net": 688.24,
-"price_czk_net": 16750,
+"price_czk_net": 16746,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1043,33 +1043,33 @@
 "currency": "EUR",
 "price_eur": 609.0,
 "price_eur_net": 511.76,
-"price_czk_net": 12455,
+"price_czk_net": 12452,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bike-components",
 "status": "ok",
 "title": "Shimano Dura-Ace Di2 FD-R9250 2-/12-speed Front Derailleur",
 "url": "https://www.bike-components.com/en-eu/p/dura-ace-di2-fd-r9250-2-12-speed-front-derailleur-84376",
-"price_local": 299.0,
+"price_local": 389.0,
 "currency": "EUR",
-"price_eur": 299.0,
-"price_eur_net": 251.26,
-"price_czk_net": 6115,
+"price_eur": 389.0,
+"price_eur_net": 326.89,
+"price_czk_net": 7954,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1079,15 +1079,15 @@
 "currency": "EUR",
 "price_eur": 559.0,
 "price_eur_net": 469.75,
-"price_czk_net": 11432,
+"price_czk_net": 11429,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "ověřit variantu; vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bike-components",
 "status": "implausible",
@@ -1104,26 +1104,26 @@
 "flag": "ověřit variantu; vyřazeno: -57.5 % vs medián ostatních shopů 287 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bike-components",
 "status": "ok",
 "title": "Shimano Dura-Ace CS-R9200-12 12-speed Cassette",
 "url": "https://www.bike-components.com/en-eu/p/dura-ace-cs-r9200-12-12-speed-cassette-84382",
-"price_local": 231.99,
+"price_local": 319.0,
 "currency": "EUR",
-"price_eur": 231.99,
-"price_eur_net": 194.95,
-"price_czk_net": 4744,
+"price_eur": 319.0,
+"price_eur_net": 268.07,
+"price_czk_net": 6522,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1140,8 +1140,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1151,15 +1151,15 @@
 "currency": "EUR",
 "price_eur": 2960.0,
 "price_eur_net": 2487.39,
-"price_czk_net": 60536,
+"price_czk_net": 60521,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1176,44 +1176,44 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bike-components",
 "status": "implausible",
 "title": "Shimano USB Charging Cable EW-EC300 for BT-DN300 Di2/FC-R9200-P Power Meter",
 "url": "https://www.bike-components.com/en-eu/p/usb-charging-cable-ew-ec300-for-bt-dn300-di2fc-r9200-p-power-meter-84426",
-"price_local": 36.99,
+"price_local": 37.99,
 "currency": "EUR",
-"price_eur": 36.99,
-"price_eur_net": 31.08,
-"price_czk_net": 756,
+"price_eur": 37.99,
+"price_eur_net": 31.92,
+"price_czk_net": 777,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -69.9 % vs medián ostatních shopů 2512 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -69.1 % vs medián ostatních shopů 2512 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bike-components",
 "status": "ok",
 "title": "Shimano USB Charging Cable EW-EC300 for BT-DN300 Di2/FC-R9200-P Power Meter",
 "url": "https://www.bike-components.com/en-eu/p/usb-charging-cable-ew-ec300-for-bt-dn300-di2fc-r9200-p-power-meter-84426",
-"price_local": 36.99,
+"price_local": 37.99,
 "currency": "EUR",
-"price_eur": 36.99,
-"price_eur_net": 31.08,
-"price_czk_net": 756,
+"price_eur": 37.99,
+"price_eur_net": 31.92,
+"price_czk_net": 777,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1230,8 +1230,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1248,8 +1248,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1259,15 +1259,15 @@
 "currency": "EUR",
 "price_eur": 3090.0,
 "price_eur_net": 2596.64,
-"price_czk_net": 63194,
+"price_czk_net": 63179,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1277,15 +1277,15 @@
 "currency": "EUR",
 "price_eur": 3510.0,
 "price_eur_net": 2949.58,
-"price_czk_net": 71784,
+"price_czk_net": 71766,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1302,8 +1302,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1313,15 +1313,15 @@
 "currency": "EUR",
 "price_eur": 2810.0,
 "price_eur_net": 2361.34,
-"price_czk_net": 57468,
+"price_czk_net": 57454,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1331,15 +1331,15 @@
 "currency": "EUR",
 "price_eur": 1660.0,
 "price_eur_net": 1394.96,
-"price_czk_net": 33949,
+"price_czk_net": 33941,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1349,15 +1349,15 @@
 "currency": "EUR",
 "price_eur": 1740.0,
 "price_eur_net": 1462.18,
-"price_czk_net": 35585,
+"price_czk_net": 35576,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1374,8 +1374,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1392,8 +1392,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1410,8 +1410,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1421,15 +1421,15 @@
 "currency": "EUR",
 "price_eur": 369.0,
 "price_eur_net": 310.08,
-"price_czk_net": 7546,
+"price_czk_net": 7545,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1439,15 +1439,15 @@
 "currency": "EUR",
 "price_eur": 169.99,
 "price_eur_net": 142.85,
-"price_czk_net": 3477,
+"price_czk_net": 3476,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1464,8 +1464,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1475,15 +1475,15 @@
 "currency": "EUR",
 "price_eur": 117.99,
 "price_eur_net": 99.15,
-"price_czk_net": 2413,
+"price_czk_net": 2412,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1500,8 +1500,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1518,8 +1518,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1536,8 +1536,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1547,15 +1547,15 @@
 "currency": "EUR",
 "price_eur": 799.99,
 "price_eur_net": 672.26,
-"price_czk_net": 16361,
+"price_czk_net": 16357,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1565,15 +1565,15 @@
 "currency": "EUR",
 "price_eur": 578.99,
 "price_eur_net": 486.55,
-"price_czk_net": 11841,
+"price_czk_net": 11838,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1583,15 +1583,15 @@
 "currency": "EUR",
 "price_eur": 254.99,
 "price_eur_net": 214.28,
-"price_czk_net": 5215,
+"price_czk_net": 5214,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1601,15 +1601,15 @@
 "currency": "EUR",
 "price_eur": 179.99,
 "price_eur_net": 151.25,
-"price_czk_net": 3681,
+"price_czk_net": 3680,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1619,15 +1619,15 @@
 "currency": "EUR",
 "price_eur": 189.99,
 "price_eur_net": 159.66,
-"price_czk_net": 3886,
+"price_czk_net": 3885,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1644,8 +1644,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1662,8 +1662,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1680,8 +1680,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1691,15 +1691,15 @@
 "currency": "EUR",
 "price_eur": 1249.0,
 "price_eur_net": 1049.58,
-"price_czk_net": 25544,
+"price_czk_net": 25537,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1716,8 +1716,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1727,15 +1727,15 @@
 "currency": "EUR",
 "price_eur": 969.99,
 "price_eur_net": 815.12,
-"price_czk_net": 19838,
+"price_czk_net": 19833,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1745,15 +1745,15 @@
 "currency": "EUR",
 "price_eur": 529.99,
 "price_eur_net": 445.37,
-"price_czk_net": 10839,
+"price_czk_net": 10836,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1763,15 +1763,15 @@
 "currency": "EUR",
 "price_eur": 279.99,
 "price_eur_net": 235.29,
-"price_czk_net": 5726,
+"price_czk_net": 5725,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1781,15 +1781,15 @@
 "currency": "EUR",
 "price_eur": 369.99,
 "price_eur_net": 310.92,
-"price_czk_net": 7567,
+"price_czk_net": 7565,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1806,8 +1806,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1817,15 +1817,15 @@
 "currency": "EUR",
 "price_eur": 194.99,
 "price_eur_net": 163.86,
-"price_czk_net": 3988,
+"price_czk_net": 3987,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1842,8 +1842,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1853,15 +1853,15 @@
 "currency": "EUR",
 "price_eur": 2149.99,
 "price_eur_net": 1806.71,
-"price_czk_net": 43970,
+"price_czk_net": 43959,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1871,15 +1871,15 @@
 "currency": "EUR",
 "price_eur": 2399.0,
 "price_eur_net": 2015.97,
-"price_czk_net": 49063,
+"price_czk_net": 49051,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bike-discount",
 "status": "implausible",
@@ -1896,8 +1896,8 @@
 "flag": "vyřazeno: -95.1 % vs medián ostatních shopů 2512 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1907,15 +1907,15 @@
 "currency": "EUR",
 "price_eur": 34.99,
 "price_eur_net": 29.4,
-"price_czk_net": 716,
+"price_czk_net": 715,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1932,8 +1932,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1950,8 +1950,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1968,8 +1968,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bike-discount",
 "status": "implausible",
@@ -1979,15 +1979,15 @@
 "currency": "EUR",
 "price_eur": 594.99,
 "price_eur_net": 499.99,
-"price_czk_net": 12168,
+"price_czk_net": 12165,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -71.4 % vs medián ostatních shopů 42500 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -71.4 % vs medián ostatních shopů 42490 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1997,15 +1997,15 @@
 "currency": "EUR",
 "price_eur": 1699.99,
 "price_eur_net": 1428.56,
-"price_czk_net": 34767,
+"price_czk_net": 34758,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -2015,15 +2015,15 @@
 "currency": "EUR",
 "price_eur": 1899.99,
 "price_eur_net": 1596.63,
-"price_czk_net": 38857,
+"price_czk_net": 38848,
 "vat": 0.19,
 "availability": "out",
 "source": "jsonld",
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -2033,15 +2033,15 @@
 "currency": "EUR",
 "price_eur": 1149.99,
 "price_eur_net": 966.38,
-"price_czk_net": 23519,
+"price_czk_net": 23513,
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2058,8 +2058,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2076,8 +2076,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2094,8 +2094,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2112,8 +2112,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2127,11 +2127,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2145,11 +2145,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2163,11 +2163,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2181,11 +2181,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2199,11 +2199,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2217,11 +2217,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2235,11 +2235,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2253,11 +2253,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2271,11 +2271,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2289,11 +2289,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2307,11 +2307,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2325,11 +2325,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2343,11 +2343,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2361,11 +2361,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2379,11 +2379,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2397,11 +2397,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2415,11 +2415,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2433,11 +2433,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2451,11 +2451,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2469,11 +2469,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2487,11 +2487,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2505,11 +2505,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2523,11 +2523,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2541,11 +2541,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2559,11 +2559,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2577,11 +2577,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2595,11 +2595,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2613,11 +2613,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2631,11 +2631,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2649,11 +2649,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2667,11 +2667,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2685,11 +2685,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2703,11 +2703,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2721,11 +2721,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2739,11 +2739,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2757,11 +2757,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2775,11 +2775,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2793,11 +2793,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2811,11 +2811,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7072 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×298 („Ujišťujeme se, že nejste robot!“, 7076 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2823,8 +2823,8 @@
 "url": "https://www.hupnakolo.cz/radici-a-brzdova-paka-shimano-105--st-r7170-trmen-br-7170/",
 "price_local": 5126.0,
 "currency": "CZK",
-"price_eur": 210.63,
-"price_eur_net": 174.07,
+"price_eur": 210.68,
+"price_eur_net": 174.11,
 "price_czk_net": 4236,
 "vat": 0.21,
 "availability": "in_stock",
@@ -2832,8 +2832,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2841,8 +2841,8 @@
 "url": "https://www.hupnakolo.cz/shimano-prehazovacka-105-rd-r7150-12-rychl--max-36z-min-11z-kapacita-41z-bal/",
 "price_local": 3745.0,
 "currency": "CZK",
-"price_eur": 153.88,
-"price_eur_net": 127.17,
+"price_eur": 153.92,
+"price_eur_net": 127.21,
 "price_czk_net": 3095,
 "vat": 0.21,
 "availability": "in_stock",
@@ -2850,8 +2850,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2859,8 +2859,8 @@
 "url": "https://www.hupnakolo.cz/presmykac-shimano-105-fd-r7150--2x12--navarka/",
 "price_local": 3402.0,
 "currency": "CZK",
-"price_eur": 139.79,
-"price_eur_net": 115.53,
+"price_eur": 139.82,
+"price_eur_net": 115.56,
 "price_czk_net": 2812,
 "vat": 0.21,
 "availability": "in_stock",
@@ -2868,8 +2868,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2877,8 +2877,8 @@
 "url": "https://www.hupnakolo.cz/shimano-kliky-105-fc-r7100-integr-klika-2x12-cerna-bez-bb-misek-bal/",
 "price_local": 2736.0,
 "currency": "CZK",
-"price_eur": 112.42,
-"price_eur_net": 92.91,
+"price_eur": 112.45,
+"price_eur_net": 92.93,
 "price_czk_net": 2261,
 "vat": 0.21,
 "availability": "in_stock",
@@ -2886,8 +2886,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -2904,8 +2904,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2913,8 +2913,8 @@
 "url": "https://www.hupnakolo.cz/shimano-kazeta-105-cs-hg710-12-12-rychl--11-36-z--bal/",
 "price_local": 1364.0,
 "currency": "CZK",
-"price_eur": 56.05,
-"price_eur_net": 46.32,
+"price_eur": 56.06,
+"price_eur_net": 46.33,
 "price_czk_net": 1127,
 "vat": 0.21,
 "availability": "in_stock",
@@ -2922,8 +2922,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2940,8 +2940,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "hupnakolo",
 "status": "implausible",
@@ -2949,17 +2949,17 @@
 "url": "https://www.hupnakolo.cz/shimano-kot-brzd-set-105-br-r7170-st-r7170-predleva-zadniprava-j-kit--st--polymer-chl-bh90100-1/",
 "price_local": 8975.0,
 "currency": "CZK",
-"price_eur": 368.78,
-"price_eur_net": 304.78,
+"price_eur": 368.87,
+"price_eur_net": 304.85,
 "price_czk_net": 7417,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
-"flag": "vyřazeno: -63.7 % vs medián ostatních shopů 20420 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -63.7 % vs medián ostatních shopů 20414 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2967,8 +2967,8 @@
 "url": "https://www.hupnakolo.cz/shimano-kot-brzd-set-ultegra-br-r8170-st-r8170-zadprava-j-kit-di2-bez-adapt-polymer-chl-bh90170c/",
 "price_local": 7236.0,
 "currency": "CZK",
-"price_eur": 297.33,
-"price_eur_net": 245.72,
+"price_eur": 297.4,
+"price_eur_net": 245.78,
 "price_czk_net": 5980,
 "vat": 0.21,
 "availability": "in_stock",
@@ -2976,8 +2976,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -2985,17 +2985,17 @@
 "url": "https://www.hupnakolo.cz/shimano-prehazovacka-ultegra-di2-rd-r8150-12-rychl--bal/",
 "price_local": 6266.0,
 "currency": "CZK",
-"price_eur": 257.47,
-"price_eur_net": 212.78,
-"price_czk_net": 5178,
+"price_eur": 257.53,
+"price_eur_net": 212.84,
+"price_czk_net": 5179,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3003,8 +3003,8 @@
 "url": "https://www.hupnakolo.cz/shimano-presmykac-ultegra-di2-fd-r8150-pro-2x12-navarka-down-swing61-66-pro-50-54z-max-16z-kapac-ba/",
 "price_local": 3690.0,
 "currency": "CZK",
-"price_eur": 151.62,
-"price_eur_net": 125.31,
+"price_eur": 151.66,
+"price_eur_net": 125.34,
 "price_czk_net": 3050,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3012,8 +3012,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3021,17 +3021,17 @@
 "url": "https://www.hupnakolo.cz/kliky-shimano-ultegra-fc-r8100-172-5mm-50-34zubu--12-speed--bez-stredoveho-loziska--v-krabicce/?parameterValueId=25509",
 "price_local": 4808.0,
 "currency": "CZK",
-"price_eur": 197.56,
-"price_eur_net": 163.27,
-"price_czk_net": 3974,
+"price_eur": 197.61,
+"price_eur_net": 163.31,
+"price_czk_net": 3973,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "hupnakolo",
 "status": "implausible",
@@ -3048,8 +3048,8 @@
 "flag": "ověřit variantu; vyřazeno: -81.9 % vs medián ostatních shopů 287 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3066,8 +3066,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3075,17 +3075,17 @@
 "url": "https://www.hupnakolo.cz/shimano-xt-cn-m8100/",
 "price_local": 608.0,
 "currency": "CZK",
-"price_eur": 24.98,
+"price_eur": 24.99,
 "price_eur_net": 20.65,
-"price_czk_net": 503,
+"price_czk_net": 502,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3102,8 +3102,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3120,8 +3120,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3129,8 +3129,8 @@
 "url": "https://www.hupnakolo.cz/zadni-kotoucova-brzda-shimano-dura-ace-di2-st-r9270-br-r9270-12rychlostni/",
 "price_local": 10394.0,
 "currency": "CZK",
-"price_eur": 427.09,
-"price_eur_net": 352.96,
+"price_eur": 427.19,
+"price_eur_net": 353.05,
 "price_czk_net": 8590,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3138,8 +3138,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3147,8 +3147,8 @@
 "url": "https://www.hupnakolo.cz/shimano-prehazovacka-dura-ace-di2-rd-r9250-12-rychl--bal/",
 "price_local": 11958.0,
 "currency": "CZK",
-"price_eur": 491.35,
-"price_eur_net": 406.07,
+"price_eur": 491.47,
+"price_eur_net": 406.18,
 "price_czk_net": 9883,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3156,8 +3156,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3174,8 +3174,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3183,8 +3183,8 @@
 "url": "https://www.hupnakolo.cz/shimano-kliky-dura-ace-fc-r9200-integr-klika-2x12-175-mm-52x36z-bez-bb-misek/",
 "price_local": 9283.0,
 "currency": "CZK",
-"price_eur": 381.44,
-"price_eur_net": 315.24,
+"price_eur": 381.53,
+"price_eur_net": 315.31,
 "price_czk_net": 7672,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3192,8 +3192,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3201,8 +3201,8 @@
 "url": "https://www.hupnakolo.cz/shimano-kliky-dura-ace-fc-r9200-p-integr-klika-2x12-172-5-mm-bez-prev-bez-bb-misek-pro-mer-vyk-bal/",
 "price_local": 28824.0,
 "currency": "CZK",
-"price_eur": 1184.37,
-"price_eur_net": 978.82,
+"price_eur": 1184.66,
+"price_eur_net": 979.06,
 "price_czk_net": 23822,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3210,8 +3210,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3219,8 +3219,8 @@
 "url": "https://www.hupnakolo.cz/shimano-cs-r9200-dura-ace-12-kazeta-11-30-zubu--v-krabicce/?parameterValueId=9618",
 "price_local": 6013.0,
 "currency": "CZK",
-"price_eur": 247.07,
-"price_eur_net": 204.19,
+"price_eur": 247.13,
+"price_eur_net": 204.24,
 "price_czk_net": 4969,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3228,8 +3228,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3237,8 +3237,8 @@
 "url": "https://www.hupnakolo.cz/shimano-xtr-cn-m9100/",
 "price_local": 958.0,
 "currency": "CZK",
-"price_eur": 39.36,
-"price_eur_net": 32.53,
+"price_eur": 39.37,
+"price_eur_net": 32.54,
 "price_czk_net": 792,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3246,8 +3246,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3264,8 +3264,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3282,8 +3282,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3291,8 +3291,8 @@
 "url": "https://www.hupnakolo.cz/shimano-baterie-di2-bt-dn300-eu-spec-bal/",
 "price_local": 2881.0,
 "currency": "CZK",
-"price_eur": 118.38,
-"price_eur_net": 97.83,
+"price_eur": 118.41,
+"price_eur_net": 97.86,
 "price_czk_net": 2381,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3300,8 +3300,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3309,8 +3309,8 @@
 "url": "https://www.hupnakolo.cz/kabel-nabijeci-ewec300-1500-mm/",
 "price_local": 929.0,
 "currency": "CZK",
-"price_eur": 38.17,
-"price_eur_net": 31.55,
+"price_eur": 38.18,
+"price_eur_net": 31.56,
 "price_czk_net": 768,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3318,8 +3318,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3328,7 +3328,7 @@
 "price_local": 950.0,
 "currency": "CZK",
 "price_eur": 39.04,
-"price_eur_net": 32.26,
+"price_eur_net": 32.27,
 "price_czk_net": 785,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3336,8 +3336,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3345,8 +3345,8 @@
 "url": "https://www.hupnakolo.cz/shimano-brzd-kotouc-ostatni-rt-cl900-center-lock-160-mm-pro-ice-tech-lock-ring--interni-/",
 "price_local": 1231.0,
 "currency": "CZK",
-"price_eur": 50.58,
-"price_eur_net": 41.8,
+"price_eur": 50.59,
+"price_eur_net": 41.81,
 "price_czk_net": 1017,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3354,8 +3354,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3363,8 +3363,8 @@
 "url": "https://www.hupnakolo.cz/sram-cring-road-4633t-kit-dm-red-e1-blk-slv/",
 "price_local": 6179.0,
 "currency": "CZK",
-"price_eur": 253.89,
-"price_eur_net": 209.83,
+"price_eur": 253.96,
+"price_eur_net": 209.88,
 "price_czk_net": 5107,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3372,8 +3372,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3390,8 +3390,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3399,8 +3399,8 @@
 "url": "https://www.hupnakolo.cz/00-7918-418-000-sram-force-axs-groupset-2--12-e2---bezdratova-silnicni-sada/",
 "price_local": 35271.0,
 "currency": "CZK",
-"price_eur": 1449.27,
-"price_eur_net": 1197.75,
+"price_eur": 1449.63,
+"price_eur_net": 1198.04,
 "price_czk_net": 29150,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3408,8 +3408,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3426,8 +3426,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "hupnakolo",
 "status": "implausible",
@@ -3435,17 +3435,17 @@
 "url": "https://www.hupnakolo.cz/sram-cring-road-4835t-kit-dm-rival-e1-blk/",
 "price_local": 2188.0,
 "currency": "CZK",
-"price_eur": 89.9,
-"price_eur_net": 74.3,
+"price_eur": 89.93,
+"price_eur_net": 74.32,
 "price_czk_net": 1808,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
-"flag": "vyřazeno: -93.7 % vs medián ostatních shopů 28734 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -93.7 % vs medián ostatních shopů 28727 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3462,8 +3462,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3471,8 +3471,8 @@
 "url": "https://www.hupnakolo.cz/00-7918-418-000-sram-force-axs-groupset-2--12-e2---bezdratova-silnicni-sada/",
 "price_local": 35271.0,
 "currency": "CZK",
-"price_eur": 1449.27,
-"price_eur_net": 1197.75,
+"price_eur": 1449.63,
+"price_eur_net": 1198.04,
 "price_czk_net": 29150,
 "vat": 0.21,
 "availability": "in_stock",
@@ -3480,8 +3480,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3498,8 +3498,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3516,8 +3516,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3534,8 +3534,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3552,8 +3552,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3570,8 +3570,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bikero",
 "status": "ok",
@@ -3579,8 +3579,8 @@
 "url": "https://www.bikero.cz/shimano-kliky-105-fc-r7100-175mm-50-34z-2x12-rychlosti-p708392/",
 "price_local": 3190.0,
 "currency": "CZK",
-"price_eur": 131.08,
-"price_eur_net": 108.33,
+"price_eur": 131.11,
+"price_eur_net": 108.35,
 "price_czk_net": 2636,
 "vat": 0.21,
 "availability": "supplier",
@@ -3588,8 +3588,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3606,8 +3606,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3624,8 +3624,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3642,8 +3642,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3660,8 +3660,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3678,8 +3678,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bikero",
 "status": "ok",
@@ -3687,8 +3687,8 @@
 "url": "https://www.bikero.cz/shimano-prehazovacka-ultegra-di2-rd-r8150-12-rychlosti-p707638/",
 "price_local": 6999.0,
 "currency": "CZK",
-"price_eur": 287.59,
-"price_eur_net": 237.68,
+"price_eur": 287.66,
+"price_eur_net": 237.73,
 "price_czk_net": 5784,
 "vat": 0.21,
 "availability": "supplier",
@@ -3696,8 +3696,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3714,8 +3714,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bikero",
 "status": "ok",
@@ -3723,8 +3723,8 @@
 "url": "https://www.bikero.cz/shimano-kliky-ultegra-fc-r8100-175mm-50-34z-2x12-rychlosti-p708386/",
 "price_local": 4790.0,
 "currency": "CZK",
-"price_eur": 196.82,
-"price_eur_net": 162.66,
+"price_eur": 196.87,
+"price_eur_net": 162.7,
 "price_czk_net": 3959,
 "vat": 0.21,
 "availability": "supplier",
@@ -3732,8 +3732,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bikero",
 "status": "implausible",
@@ -3750,8 +3750,8 @@
 "flag": "ověřit variantu; vyřazeno: -49.0 % vs medián ostatních shopů 284 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3768,8 +3768,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3786,8 +3786,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3804,8 +3804,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3822,8 +3822,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3840,8 +3840,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3858,8 +3858,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3876,8 +3876,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3894,8 +3894,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bikero",
 "status": "implausible",
@@ -3912,8 +3912,8 @@
 "flag": "ověřit variantu; vyřazeno: -49.0 % vs medián ostatních shopů 284 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3930,8 +3930,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3948,8 +3948,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3966,8 +3966,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -3984,8 +3984,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bikero",
 "status": "ok",
@@ -3993,8 +3993,8 @@
 "url": "https://www.bikero.cz/shimano-baterie-di2-bt-dn300-p708161/",
 "price_local": 3390.0,
 "currency": "CZK",
-"price_eur": 139.29,
-"price_eur_net": 115.12,
+"price_eur": 139.33,
+"price_eur_net": 115.15,
 "price_czk_net": 2802,
 "vat": 0.21,
 "availability": "supplier",
@@ -4002,8 +4002,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bikero",
 "status": "ok",
@@ -4011,8 +4011,8 @@
 "url": "https://www.bikero.cz/shimano-usb-di2-nabijeci-kabel-ew-ec300-1500-mm-p708164/",
 "price_local": 900.0,
 "currency": "CZK",
-"price_eur": 36.98,
-"price_eur_net": 30.56,
+"price_eur": 36.99,
+"price_eur_net": 30.57,
 "price_czk_net": 744,
 "vat": 0.21,
 "availability": "supplier",
@@ -4020,8 +4020,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4038,8 +4038,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4056,8 +4056,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4074,8 +4074,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4092,8 +4092,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4110,8 +4110,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4128,8 +4128,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4146,8 +4146,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4164,8 +4164,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4182,8 +4182,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bikero",
 "status": "implausible",
@@ -4191,17 +4191,17 @@
 "url": "https://www.bikero.cz/sram-kladky-prehazovacky-rival-etap-axs-ocelova-loziska-sada-p811630/",
 "price_local": 999.0,
 "currency": "CZK",
-"price_eur": 41.05,
-"price_eur_net": 33.92,
+"price_eur": 41.06,
+"price_eur_net": 33.93,
 "price_czk_net": 826,
 "vat": 0.21,
 "availability": "supplier",
 "source": "jsonld",
-"flag": "ověřit variantu; vyřazeno: -94.0 % vs medián ostatních shopů 13666 Kč – nejspíš jiný sortiment"
+"flag": "ověřit variantu; vyřazeno: -94.0 % vs medián ostatních shopů 13760 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4218,8 +4218,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4236,8 +4236,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4245,8 +4245,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/prehazovacky/silnicni/shimano-105-rd-r7150-di2-prehazovacka-12-kolo-dlouhe-raminko-gs-p291470.html",
 "price_local": 4499.0,
 "currency": "CZK",
-"price_eur": 184.86,
-"price_eur_net": 152.78,
+"price_eur": 184.91,
+"price_eur_net": 152.82,
 "price_czk_net": 3718,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4254,8 +4254,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4263,8 +4263,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/presmykace/silnicni/shimano-105-fd-r7150-di2-presmykac-2x12-na-navarku-p186629.html",
 "price_local": 3649.0,
 "currency": "CZK",
-"price_eur": 149.94,
-"price_eur_net": 123.91,
+"price_eur": 149.97,
+"price_eur_net": 123.94,
 "price_czk_net": 3016,
 "vat": 0.21,
 "availability": "out",
@@ -4272,8 +4272,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4281,8 +4281,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/kliky-a-prevodniky/silnicni-a-gravel/shimano-105-fc-r7100-htii-kliky-2x12-50-34t-p186630.html",
 "price_local": 3199.0,
 "currency": "CZK",
-"price_eur": 131.45,
-"price_eur_net": 108.63,
+"price_eur": 131.48,
+"price_eur_net": 108.66,
 "price_czk_net": 2644,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4290,8 +4290,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4308,8 +4308,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4326,8 +4326,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4344,8 +4344,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4362,8 +4362,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4371,8 +4371,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/razeni/silnicni-a-gravel/shimano-ultegra-st-r8170-br-r8170-di2-razeni-hydr-brzda-12-rychl-prava-flat-mount-had-1-700-mm-p223426.html",
 "price_local": 7699.0,
 "currency": "CZK",
-"price_eur": 316.35,
-"price_eur_net": 261.45,
+"price_eur": 316.43,
+"price_eur_net": 261.51,
 "price_czk_net": 6363,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4380,8 +4380,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -4395,11 +4395,11 @@
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -97.2 % vs medián ostatních shopů 5358 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -97.2 % vs medián ostatních shopů 5357 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4407,8 +4407,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/presmykace/silnicni/shimano-ultegra-fd-r8150-di2-presmykac-2x12-down-swing-na-navarku-p147847.html",
 "price_local": 4049.0,
 "currency": "CZK",
-"price_eur": 166.37,
-"price_eur_net": 137.5,
+"price_eur": 166.41,
+"price_eur_net": 137.53,
 "price_czk_net": 3346,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4416,8 +4416,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4425,8 +4425,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/kliky-a-prevodniky/silnicni-a-gravel/shimano-ultegra-fc-r8100-kliky-ht-ii-50-34t-2x12-p147846.html",
 "price_local": 4349.0,
 "currency": "CZK",
-"price_eur": 178.7,
-"price_eur_net": 147.69,
+"price_eur": 178.74,
+"price_eur_net": 147.72,
 "price_czk_net": 3594,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4434,8 +4434,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -4443,7 +4443,7 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/brzdy/dily-a-adaptery/shimano-sm-maf160-predni-adapter-na-kotouc-160-mm-z-is-na-pm-p167.html",
 "price_local": 169.0,
 "currency": "CZK",
-"price_eur": 6.94,
+"price_eur": 6.95,
 "price_eur_net": 5.74,
 "price_czk_net": 140,
 "vat": 0.21,
@@ -4452,8 +4452,8 @@
 "flag": "ověřit variantu; vyřazeno: -51.2 % vs medián ostatních shopů 287 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4470,8 +4470,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4488,8 +4488,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4506,8 +4506,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4524,26 +4524,26 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "mtbiker",
 "status": "ok",
 "title": "Shimano Dura-Ace Di2 ST-R9270/BR-R9270 řazení/hydr. brzda, 12-rychl., pravé, Flat Mount, had. 1 700 mm",
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/razeni/silnicni-a-gravel/shimano-dura-ace-di2-st-r9270-br-r9270-razeni-hydr-brzda-12-rychl-prave-flat-mount-had-1-700-mm-p177661.html",
-"price_local": 13990.0,
+"price_local": 12490.0,
 "currency": "CZK",
-"price_eur": 574.84,
-"price_eur_net": 475.08,
-"price_czk_net": 11562,
+"price_eur": 513.34,
+"price_eur_net": 424.25,
+"price_czk_net": 10322,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4551,8 +4551,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/prehazovacky/silnicni/shimano-dura-ace-rd-r9250-di2-shadow-rd-prehazovacka-12-kolo-dlouhe-raminko-gs-p203761.html",
 "price_local": 14490.0,
 "currency": "CZK",
-"price_eur": 595.39,
-"price_eur_net": 492.06,
+"price_eur": 595.54,
+"price_eur_net": 492.18,
 "price_czk_net": 11975,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4560,8 +4560,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4569,8 +4569,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/sady/silnicni-sady/shimano-dura-ace-di2-elektro-sada-bez-klik-rd-r9250-fd-r9250-cs-r9200-p148051.html",
 "price_local": 35990.0,
 "currency": "CZK",
-"price_eur": 1478.82,
-"price_eur_net": 1222.16,
+"price_eur": 1479.18,
+"price_eur_net": 1222.47,
 "price_czk_net": 29744,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4578,8 +4578,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4587,8 +4587,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/kliky-a-prevodniky/silnicni-a-gravel/shimano-dura-ace-fc-r9200-ht-ii-kliky-2x12-52-36t-p147855.html",
 "price_local": 10490.0,
 "currency": "CZK",
-"price_eur": 431.03,
-"price_eur_net": 356.22,
+"price_eur": 431.14,
+"price_eur_net": 356.31,
 "price_czk_net": 8669,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4596,8 +4596,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -4605,7 +4605,7 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/brzdy/dily-a-adaptery/shimano-sm-maf160-predni-adapter-na-kotouc-160-mm-z-is-na-pm-p167.html",
 "price_local": 169.0,
 "currency": "CZK",
-"price_eur": 6.94,
+"price_eur": 6.95,
 "price_eur_net": 5.74,
 "price_czk_net": 140,
 "vat": 0.21,
@@ -4614,8 +4614,8 @@
 "flag": "ověřit variantu; vyřazeno: -51.2 % vs medián ostatních shopů 287 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4623,8 +4623,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/kazety-a-pastorky/silnicni/shimano-dura-ace-cs-r9200-kazeta-12-rychlostni-11-30t-oem-p419289.html",
 "price_local": 6899.0,
 "currency": "CZK",
-"price_eur": 283.48,
-"price_eur_net": 234.28,
+"price_eur": 283.55,
+"price_eur_net": 234.34,
 "price_czk_net": 5702,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4632,8 +4632,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4650,8 +4650,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -4659,17 +4659,17 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/sady/silnicni-sady/shimano-dura-ace-di2-elektro-sada-bez-klik-rd-r9250-fd-r9250-cs-r9200-p148051.html",
 "price_local": 35990.0,
 "currency": "CZK",
-"price_eur": 1478.82,
-"price_eur_net": 1222.16,
+"price_eur": 1479.18,
+"price_eur_net": 1222.47,
 "price_czk_net": 29744,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -45.7 % vs medián ostatních shopů 54746 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -45.7 % vs medián ostatních shopů 54733 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4686,8 +4686,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4695,8 +4695,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/sady/prislusenstvi-k-elektronickym-sadam/shimano-di2-bt-dn300-baterie-zabudovatelna-p150956.html",
 "price_local": 3199.0,
 "currency": "CZK",
-"price_eur": 131.45,
-"price_eur_net": 108.63,
+"price_eur": 131.48,
+"price_eur_net": 108.66,
 "price_czk_net": 2644,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4704,8 +4704,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4713,8 +4713,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/sady/prislusenstvi-k-elektronickym-sadam/shimano-ew-ec300-nabijeci-kabel-1500-mm-p151110.html",
 "price_local": 799.0,
 "currency": "CZK",
-"price_eur": 32.83,
-"price_eur_net": 27.13,
+"price_eur": 32.84,
+"price_eur_net": 27.14,
 "price_czk_net": 660,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4722,8 +4722,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4731,8 +4731,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/brzdy/brzdove-kotouce/shimano-rt-cl800-brzdovy-kotouc-160-mm-centerlock-p186626.html",
 "price_local": 899.0,
 "currency": "CZK",
-"price_eur": 36.94,
-"price_eur_net": 30.53,
+"price_eur": 36.95,
+"price_eur_net": 30.54,
 "price_czk_net": 743,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4740,8 +4740,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4749,8 +4749,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/brzdy/brzdove-kotouce/shimano-rt-cl900-brzdovy-kotouc-160-mm-center-lock-s-vnitrni-matici-ice-tech-freeza-p186743.html",
 "price_local": 1199.0,
 "currency": "CZK",
-"price_eur": 49.27,
-"price_eur_net": 40.72,
+"price_eur": 49.28,
+"price_eur_net": 40.73,
 "price_czk_net": 991,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4758,8 +4758,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4776,8 +4776,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -4785,17 +4785,17 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/wattmetry/sram-red-axs-e1-sada-prevodniku-s-wattmetrem-p285937.html",
 "price_local": 15990.0,
 "currency": "CZK",
-"price_eur": 657.02,
-"price_eur_net": 543.0,
+"price_eur": 657.19,
+"price_eur_net": 543.13,
 "price_czk_net": 13215,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -68.5 % vs medián ostatních shopů 41976 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -68.5 % vs medián ostatních shopů 41966 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4803,8 +4803,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/sady/silnicni-sady/sram-force-axs-e2-2x12-usb-c-sada-bez-klik-p381203.html",
 "price_local": 31990.0,
 "currency": "CZK",
-"price_eur": 1314.46,
-"price_eur_net": 1086.33,
+"price_eur": 1314.78,
+"price_eur_net": 1086.6,
 "price_czk_net": 26438,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4812,8 +4812,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4830,8 +4830,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4848,8 +4848,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -4866,8 +4866,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4875,8 +4875,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/sady/silnicni-sady/sram-force-axs-e2-2x12-usb-c-sada-bez-klik-p381203.html",
 "price_local": 31990.0,
 "currency": "CZK",
-"price_eur": 1314.46,
-"price_eur_net": 1086.33,
+"price_eur": 1314.78,
+"price_eur_net": 1086.6,
 "price_czk_net": 26438,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4884,8 +4884,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -4893,17 +4893,17 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/prehazovacky/prislusenstvi/sram-rival-etap-axs-sada-kladek-prehazovacky-ocelova-loziska-p133682.html",
 "price_local": 589.0,
 "currency": "CZK",
-"price_eur": 24.2,
-"price_eur_net": 20.0,
+"price_eur": 24.21,
+"price_eur_net": 20.01,
 "price_czk_net": 487,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "ověřit variantu; vyřazeno: -96.5 % vs medián ostatních shopů 13835 Kč – nejspíš jiný sortiment"
+"flag": "ověřit variantu; vyřazeno: -96.5 % vs medián ostatních shopů 13929 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -4911,8 +4911,8 @@
 "url": "https://www.mtbiker.cz/shop/cyklistika/komponenty/brzdy/dily-a-adaptery/jagwire-sport-dot-sram-red-etap-sada-hydraulicke-hadice-a-koncovek-p215935.html",
 "price_local": 929.0,
 "currency": "CZK",
-"price_eur": 38.17,
-"price_eur_net": 31.55,
+"price_eur": 38.18,
+"price_eur_net": 31.56,
 "price_czk_net": 768,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4920,8 +4920,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4929,8 +4929,8 @@
 "url": "https://www.kupkolo.cz/radici-a-brzdova-paka-shimano-105-di2-st-r7170-2x12_z119215/",
 "price_local": 4590.0,
 "currency": "CZK",
-"price_eur": 188.6,
-"price_eur_net": 155.87,
+"price_eur": 188.65,
+"price_eur_net": 155.91,
 "price_czk_net": 3793,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4938,8 +4938,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4947,17 +4947,17 @@
 "url": "https://www.kupkolo.cz/prehazovacka-shimano-105-di2-rd-r7150-12s_z119220/",
 "price_local": 3990.0,
 "currency": "CZK",
-"price_eur": 163.95,
-"price_eur_net": 135.49,
-"price_czk_net": 3297,
+"price_eur": 163.99,
+"price_eur_net": 135.53,
+"price_czk_net": 3298,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4965,8 +4965,8 @@
 "url": "https://www.kupkolo.cz/presmykac-shimano-105-fd-r7150-2x12-di2_z123245/",
 "price_local": 2190.0,
 "currency": "CZK",
-"price_eur": 89.99,
-"price_eur_net": 74.37,
+"price_eur": 90.01,
+"price_eur_net": 74.39,
 "price_czk_net": 1810,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4974,8 +4974,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4983,8 +4983,8 @@
 "url": "https://www.kupkolo.cz/kliky-shimano-105-fc-r7100-2x12s_z119207/",
 "price_local": 2790.0,
 "currency": "CZK",
-"price_eur": 114.64,
-"price_eur_net": 94.74,
+"price_eur": 114.67,
+"price_eur_net": 94.77,
 "price_czk_net": 2306,
 "vat": 0.21,
 "availability": "in_stock",
@@ -4992,8 +4992,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5010,8 +5010,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5028,8 +5028,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5046,8 +5046,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5064,8 +5064,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5073,8 +5073,8 @@
 "url": "https://www.kupkolo.cz/radici-a-brzdova-paka-shimano-ultegra-di2-2x12s-st-r8170-trmen-br-r8170_z122996/",
 "price_local": 6990.0,
 "currency": "CZK",
-"price_eur": 287.22,
-"price_eur_net": 237.37,
+"price_eur": 287.29,
+"price_eur_net": 237.43,
 "price_czk_net": 5777,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5082,8 +5082,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5091,8 +5091,8 @@
 "url": "https://www.kupkolo.cz/prehazovacka-shimano-ultegra-rd-r8150-12s-di2_z116563/",
 "price_local": 5990.0,
 "currency": "CZK",
-"price_eur": 246.13,
-"price_eur_net": 203.41,
+"price_eur": 246.19,
+"price_eur_net": 203.46,
 "price_czk_net": 4950,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5100,8 +5100,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5109,8 +5109,8 @@
 "url": "https://www.kupkolo.cz/presmykac-shimano-ultegra-fd-r8150-2x12-di2_z116564/",
 "price_local": 3499.0,
 "currency": "CZK",
-"price_eur": 143.77,
-"price_eur_net": 118.82,
+"price_eur": 143.81,
+"price_eur_net": 118.85,
 "price_czk_net": 2892,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5118,8 +5118,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5127,8 +5127,8 @@
 "url": "https://www.kupkolo.cz/kliky-shimano-ultegra-fc-r8100_z116228/",
 "price_local": 4400.0,
 "currency": "CZK",
-"price_eur": 180.79,
-"price_eur_net": 149.42,
+"price_eur": 180.84,
+"price_eur_net": 149.45,
 "price_czk_net": 3636,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5136,8 +5136,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "kupkolo",
 "status": "implausible",
@@ -5154,8 +5154,8 @@
 "flag": "ověřit variantu; vyřazeno: -62.7 % vs medián ostatních shopů 287 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5172,8 +5172,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5190,8 +5190,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5208,8 +5208,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5226,8 +5226,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5235,8 +5235,8 @@
 "url": "https://www.kupkolo.cz/radici-a-brzdova-paka-shimano-dura-ace-di2-st-r9270-trmen-br-r9270_z123165/",
 "price_local": 9279.0,
 "currency": "CZK",
-"price_eur": 381.27,
-"price_eur_net": 315.1,
+"price_eur": 381.37,
+"price_eur_net": 315.18,
 "price_czk_net": 7669,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5244,8 +5244,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "kupkolo",
 "status": "implausible",
@@ -5262,8 +5262,8 @@
 "flag": "vyřazeno: -97.6 % vs medián ostatních shopů 11975 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5271,8 +5271,8 @@
 "url": "https://www.kupkolo.cz/presmykac-shimano-dura-ace-fd-r9250-2x12-di2_z116539/",
 "price_local": 6379.0,
 "currency": "CZK",
-"price_eur": 262.11,
-"price_eur_net": 216.62,
+"price_eur": 262.18,
+"price_eur_net": 216.67,
 "price_czk_net": 5272,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5280,8 +5280,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5289,8 +5289,8 @@
 "url": "https://www.kupkolo.cz/kliky-shimano-dura-ace-fc-r9200_z116149/",
 "price_local": 8990.0,
 "currency": "CZK",
-"price_eur": 369.4,
-"price_eur_net": 305.29,
+"price_eur": 369.49,
+"price_eur_net": 305.36,
 "price_czk_net": 7430,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5298,8 +5298,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "kupkolo",
 "status": "implausible",
@@ -5316,8 +5316,8 @@
 "flag": "ověřit variantu; vyřazeno: -62.7 % vs medián ostatních shopů 287 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5325,8 +5325,8 @@
 "url": "https://www.kupkolo.cz/kazeta-silnicni-shimano-dura-ace-cs-r9200-12s_z114733/",
 "price_local": 4879.0,
 "currency": "CZK",
-"price_eur": 200.48,
-"price_eur_net": 165.68,
+"price_eur": 200.53,
+"price_eur_net": 165.72,
 "price_czk_net": 4032,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5334,8 +5334,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5352,8 +5352,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5370,8 +5370,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5388,8 +5388,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5397,8 +5397,8 @@
 "url": "https://www.kupkolo.cz/shimano-baterie-di2-bt-dn300_z116543/",
 "price_local": 2790.0,
 "currency": "CZK",
-"price_eur": 114.64,
-"price_eur_net": 94.74,
+"price_eur": 114.67,
+"price_eur_net": 94.77,
 "price_czk_net": 2306,
 "vat": 0.21,
 "availability": "in_stock",
@@ -5406,8 +5406,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5415,17 +5415,17 @@
 "url": "https://www.kupkolo.cz/shimano-ew-ec300-nabijeci-konektor-di2-powermetr-12s_z116542/",
 "price_local": 890.0,
 "currency": "CZK",
-"price_eur": 36.57,
-"price_eur_net": 30.22,
-"price_czk_net": 735,
+"price_eur": 36.58,
+"price_eur_net": 30.23,
+"price_czk_net": 736,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "jsonld",
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5442,8 +5442,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5460,8 +5460,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5478,8 +5478,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5496,8 +5496,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5514,8 +5514,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5532,8 +5532,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5550,8 +5550,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5568,8 +5568,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5586,8 +5586,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5604,8 +5604,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5622,8 +5622,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5637,11 +5637,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5655,11 +5655,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5673,11 +5673,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5691,11 +5691,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5709,11 +5709,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5727,11 +5727,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5745,11 +5745,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5763,11 +5763,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5781,11 +5781,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5799,11 +5799,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5817,11 +5817,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5835,11 +5835,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5853,11 +5853,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5871,11 +5871,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5889,11 +5889,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5907,11 +5907,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5925,11 +5925,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5943,11 +5943,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5961,11 +5961,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5979,11 +5979,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5997,11 +5997,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6015,11 +6015,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6033,11 +6033,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6051,11 +6051,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6069,11 +6069,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6087,11 +6087,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6105,11 +6105,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6123,11 +6123,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6141,11 +6141,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6159,11 +6159,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6177,11 +6177,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6195,11 +6195,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6213,11 +6213,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6231,11 +6231,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6249,11 +6249,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6267,11 +6267,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6285,11 +6285,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6303,11 +6303,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 },
 {
-"date": "2026-12-03",
-"run_ts": "2026-12-03T03:30:14Z",
+"date": "2026-12-04",
+"run_ts": "2026-12-04T05:00:14Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6321,7 +6321,7 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9089 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9092 B)"
 }
 ]
 }
