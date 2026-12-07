@@ -1,13 +1,13 @@
 {
-"run_ts": "2026-12-06T12:57:02Z",
+"run_ts": "2026-12-07T14:47:13Z",
 "fx": {
 "rate": 24.398,
 "date": "2026-12-04"
 },
 "rows": [
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "starbike",
 "status": "ok",
@@ -24,8 +24,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "starbike",
 "status": "not_found",
@@ -42,8 +42,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "starbike",
 "status": "ok",
@@ -60,8 +60,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "starbike",
 "status": "ok",
@@ -78,8 +78,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "starbike",
 "status": "not_found",
@@ -96,8 +96,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "starbike",
 "status": "not_found",
@@ -114,8 +114,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "starbike",
 "status": "ok",
@@ -132,8 +132,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -150,8 +150,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "starbike",
 "status": "ok",
@@ -168,8 +168,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "starbike",
 "status": "ok",
@@ -186,8 +186,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "starbike",
 "status": "ok",
@@ -204,8 +204,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "starbike",
 "status": "ok",
@@ -222,8 +222,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "starbike",
 "status": "ok",
@@ -240,8 +240,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "starbike",
 "status": "not_found",
@@ -258,8 +258,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "starbike",
 "status": "ok",
@@ -276,8 +276,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -294,8 +294,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "starbike",
 "status": "ok",
@@ -312,8 +312,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "starbike",
 "status": "ok",
@@ -330,8 +330,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "starbike",
 "status": "ok",
@@ -348,8 +348,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "starbike",
 "status": "ok",
@@ -366,8 +366,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "starbike",
 "status": "ok",
@@ -384,8 +384,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "starbike",
 "status": "ok",
@@ -402,8 +402,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "starbike",
 "status": "ok",
@@ -420,8 +420,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "starbike",
 "status": "ok",
@@ -438,8 +438,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -456,8 +456,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -474,8 +474,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "starbike",
 "status": "ok",
@@ -492,8 +492,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "starbike",
 "status": "ok",
@@ -510,8 +510,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "starbike",
 "status": "ok",
@@ -528,8 +528,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "starbike",
 "status": "ok",
@@ -546,8 +546,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "starbike",
 "status": "not_found",
@@ -564,8 +564,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -582,8 +582,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -600,8 +600,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -618,8 +618,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "starbike",
 "status": "not_found",
@@ -636,8 +636,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "starbike",
 "status": "not_found",
@@ -654,8 +654,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -672,8 +672,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "starbike",
 "status": "ok",
@@ -690,8 +690,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "starbike",
 "status": "not_found",
@@ -708,8 +708,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bike-components",
 "status": "ok",
@@ -726,8 +726,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -744,8 +744,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bike-components",
 "status": "implausible",
@@ -762,8 +762,8 @@
 "flag": "vyprodáno; vyřazeno: -43.8 % vs medián ostatních shopů 2812 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bike-components",
 "status": "ok",
@@ -780,8 +780,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -798,8 +798,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bike-components",
 "status": "ok",
@@ -816,8 +816,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bike-components",
 "status": "ok",
@@ -834,8 +834,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -852,8 +852,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bike-components",
 "status": "ok",
@@ -870,8 +870,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -888,8 +888,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -906,8 +906,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bike-components",
 "status": "ok",
@@ -924,8 +924,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -942,8 +942,8 @@
 "flag": "ověřit variantu; vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bike-components",
 "status": "ok",
@@ -960,8 +960,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bike-components",
 "status": "ok",
@@ -978,8 +978,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -996,8 +996,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1014,8 +1014,8 @@
 "flag": "ověřit variantu; vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1032,8 +1032,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1050,8 +1050,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1068,8 +1068,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1086,8 +1086,8 @@
 "flag": "ověřit variantu; vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bike-components",
 "status": "implausible",
@@ -1104,8 +1104,8 @@
 "flag": "ověřit variantu; vyřazeno: -57.2 % vs medián ostatních shopů 288 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1122,8 +1122,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1140,8 +1140,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1158,8 +1158,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1176,8 +1176,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bike-components",
 "status": "implausible",
@@ -1191,11 +1191,11 @@
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -69.0 % vs medián ostatních shopů 2512 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -68.6 % vs medián ostatních shopů 2478 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1212,8 +1212,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1230,8 +1230,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1248,8 +1248,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1266,8 +1266,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1284,8 +1284,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1302,8 +1302,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1320,8 +1320,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1338,8 +1338,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bike-components",
 "status": "ok",
@@ -1356,8 +1356,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1374,8 +1374,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1392,8 +1392,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bike-components",
 "status": "not_found",
@@ -1410,8 +1410,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1428,8 +1428,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1446,8 +1446,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1464,8 +1464,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1482,8 +1482,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1500,8 +1500,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1518,8 +1518,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1536,8 +1536,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1554,8 +1554,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1572,8 +1572,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1590,8 +1590,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1608,8 +1608,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1626,8 +1626,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1644,8 +1644,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1662,8 +1662,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1680,8 +1680,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1698,8 +1698,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1716,8 +1716,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1734,8 +1734,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1752,8 +1752,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1770,8 +1770,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1788,8 +1788,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1806,8 +1806,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1824,8 +1824,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1842,8 +1842,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1860,8 +1860,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1878,8 +1878,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bike-discount",
 "status": "implausible",
@@ -1893,11 +1893,11 @@
 "vat": 0.19,
 "availability": "in_stock",
 "source": "jsonld",
-"flag": "vyřazeno: -95.1 % vs medián ostatních shopů 2512 Kč – nejspíš jiný sortiment"
+"flag": "vyřazeno: -95.0 % vs medián ostatních shopů 2478 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -1914,8 +1914,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1932,8 +1932,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1950,8 +1950,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -1968,8 +1968,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bike-discount",
 "status": "implausible",
@@ -1986,8 +1986,8 @@
 "flag": "vyřazeno: -68.9 % vs medián ostatních shopů 42590 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -2004,8 +2004,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -2022,8 +2022,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bike-discount",
 "status": "ok",
@@ -2040,8 +2040,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2058,8 +2058,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2076,8 +2076,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2094,8 +2094,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bike-discount",
 "status": "not_found",
@@ -2112,8 +2112,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2127,11 +2127,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2145,11 +2145,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2163,11 +2163,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2181,11 +2181,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2199,11 +2199,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2217,11 +2217,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2235,11 +2235,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2253,11 +2253,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2271,11 +2271,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2289,11 +2289,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2307,11 +2307,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2325,11 +2325,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2343,11 +2343,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2361,11 +2361,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2379,11 +2379,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2397,11 +2397,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2415,11 +2415,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2433,11 +2433,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2451,11 +2451,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2469,11 +2469,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2487,11 +2487,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2505,11 +2505,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2523,11 +2523,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2541,11 +2541,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2559,11 +2559,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2577,11 +2577,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2595,11 +2595,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2613,11 +2613,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2631,11 +2631,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2649,11 +2649,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2667,11 +2667,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2685,11 +2685,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2703,11 +2703,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2721,11 +2721,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2739,11 +2739,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2757,11 +2757,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2775,11 +2775,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2793,11 +2793,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "koloshop",
 "status": "not_found",
@@ -2811,11 +2811,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7074 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 200×299 („Ujišťujeme se, že nejste robot!“, 7347 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -2832,8 +2832,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -2850,8 +2850,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -2868,8 +2868,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -2886,8 +2886,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -2904,8 +2904,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -2922,8 +2922,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -2940,8 +2940,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -2958,8 +2958,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -2976,8 +2976,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -2994,8 +2994,8 @@
 "flag": "vyřazeno: -97.2 % vs medián ostatních shopů 5346 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3012,8 +3012,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3030,8 +3030,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -3048,8 +3048,8 @@
 "flag": "ověřit variantu; vyřazeno: -51.3 % vs medián ostatních shopů 288 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3066,8 +3066,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3084,8 +3084,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3102,8 +3102,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3120,8 +3120,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3138,8 +3138,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3156,8 +3156,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3174,8 +3174,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3192,8 +3192,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -3210,8 +3210,8 @@
 "flag": "ověřit variantu; vyřazeno: -51.3 % vs medián ostatních shopů 288 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3228,8 +3228,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3246,8 +3246,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -3264,8 +3264,8 @@
 "flag": "vyřazeno: -45.8 % vs medián ostatních shopů 54883 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3282,8 +3282,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3300,8 +3300,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3318,8 +3318,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3336,8 +3336,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3354,8 +3354,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3372,8 +3372,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -3390,8 +3390,8 @@
 "flag": "vyřazeno: -69.0 % vs medián ostatních shopů 42600 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3408,8 +3408,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3426,8 +3426,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3444,8 +3444,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "mtbiker",
 "status": "not_found",
@@ -3462,8 +3462,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3480,8 +3480,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "mtbiker",
 "status": "implausible",
@@ -3498,8 +3498,8 @@
 "flag": "ověřit variantu; vyřazeno: -96.4 % vs medián ostatních shopů 13710 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "mtbiker",
 "status": "ok",
@@ -3516,8 +3516,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3534,8 +3534,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3552,8 +3552,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3570,8 +3570,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3588,8 +3588,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3606,8 +3606,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3624,26 +3624,26 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "hupnakolo",
 "status": "ok",
 "title": "Shimano CN-M7100 řetěz 12 rychlostí, 116 článků, Quick-Link, sáček",
 "url": "https://www.hupnakolo.cz/shimano-retez-slx-cn-m7100-12rychl-116cl--s-rychlospojkou-box-20-ks/",
-"price_local": 442.0,
+"price_local": 429.0,
 "currency": "CZK",
-"price_eur": 18.12,
-"price_eur_net": 14.97,
-"price_czk_net": 365,
+"price_eur": 17.58,
+"price_eur_net": 14.53,
+"price_czk_net": 355,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "hupnakolo",
 "status": "implausible",
@@ -3660,8 +3660,8 @@
 "flag": "vyřazeno: -63.8 % vs medián ostatních shopů 20471 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3678,8 +3678,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3696,8 +3696,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3714,8 +3714,8 @@
 "flag": "vyprodáno"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3732,8 +3732,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "hupnakolo",
 "status": "implausible",
@@ -3750,8 +3750,8 @@
 "flag": "ověřit variantu; vyřazeno: -81.9 % vs medián ostatních shopů 288 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3768,26 +3768,26 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "hupnakolo",
 "status": "ok",
 "title": "Shimano CN-M8100 řetěz 12 rychlostí, Quick-Link",
 "url": "https://www.hupnakolo.cz/shimano-xt-cn-m8100/",
-"price_local": 608.0,
+"price_local": 675.0,
 "currency": "CZK",
-"price_eur": 24.92,
-"price_eur_net": 20.6,
-"price_czk_net": 503,
+"price_eur": 27.67,
+"price_eur_net": 22.86,
+"price_czk_net": 558,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3804,8 +3804,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3822,8 +3822,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3840,8 +3840,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3858,8 +3858,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3876,8 +3876,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3894,8 +3894,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3912,8 +3912,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3930,8 +3930,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -3948,8 +3948,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3966,8 +3966,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -3984,26 +3984,26 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "hupnakolo",
 "status": "ok",
 "title": "Shimano Di2 BT-DN300 vnitřní baterie, 3 porty SD300",
 "url": "https://www.hupnakolo.cz/shimano-baterie-di2-bt-dn300-eu-spec-bal/",
-"price_local": 2881.0,
+"price_local": 2796.0,
 "currency": "CZK",
-"price_eur": 118.08,
-"price_eur_net": 97.59,
-"price_czk_net": 2381,
+"price_eur": 114.6,
+"price_eur_net": 94.71,
+"price_czk_net": 2311,
 "vat": 0.21,
 "availability": "in_stock",
 "source": "meta",
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -4020,8 +4020,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -4038,8 +4038,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -4056,8 +4056,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -4074,8 +4074,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -4092,8 +4092,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -4110,8 +4110,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -4128,8 +4128,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "hupnakolo",
 "status": "implausible",
@@ -4146,8 +4146,8 @@
 "flag": "vyřazeno: -93.6 % vs medián ostatních shopů 28806 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -4164,8 +4164,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "hupnakolo",
 "status": "ok",
@@ -4182,8 +4182,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -4200,8 +4200,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "hupnakolo",
 "status": "not_found",
@@ -4218,8 +4218,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4236,8 +4236,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4254,8 +4254,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4272,8 +4272,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bikero",
 "status": "ok",
@@ -4290,8 +4290,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4308,8 +4308,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4326,8 +4326,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4344,8 +4344,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4362,8 +4362,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4380,8 +4380,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bikero",
 "status": "ok",
@@ -4398,8 +4398,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4416,8 +4416,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bikero",
 "status": "ok",
@@ -4434,8 +4434,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bikero",
 "status": "implausible",
@@ -4452,8 +4452,8 @@
 "flag": "ověřit variantu; vyřazeno: -49.1 % vs medián ostatních shopů 285 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4470,8 +4470,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4488,8 +4488,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4506,8 +4506,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4524,8 +4524,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4542,8 +4542,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4560,8 +4560,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4578,8 +4578,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4596,8 +4596,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bikero",
 "status": "implausible",
@@ -4614,8 +4614,8 @@
 "flag": "ověřit variantu; vyřazeno: -49.1 % vs medián ostatních shopů 285 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4632,8 +4632,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4650,8 +4650,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4668,8 +4668,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4686,8 +4686,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bikero",
 "status": "ok",
@@ -4704,8 +4704,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bikero",
 "status": "ok",
@@ -4722,8 +4722,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4740,8 +4740,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4758,8 +4758,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4776,8 +4776,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4794,8 +4794,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4812,8 +4812,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4830,8 +4830,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4848,8 +4848,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4866,8 +4866,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4884,8 +4884,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bikero",
 "status": "implausible",
@@ -4902,8 +4902,8 @@
 "flag": "ověřit variantu; vyřazeno: -93.9 % vs medián ostatních shopů 13540 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bikero",
 "status": "not_found",
@@ -4920,8 +4920,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4938,8 +4938,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4956,8 +4956,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4974,8 +4974,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -4992,8 +4992,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5010,8 +5010,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5028,8 +5028,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5046,8 +5046,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5064,8 +5064,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5082,8 +5082,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5100,8 +5100,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5118,8 +5118,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5136,8 +5136,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "kupkolo",
 "status": "implausible",
@@ -5154,8 +5154,8 @@
 "flag": "ověřit variantu; vyřazeno: -62.8 % vs medián ostatních shopů 288 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5172,8 +5172,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5190,8 +5190,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5208,8 +5208,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5226,8 +5226,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5244,8 +5244,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "kupkolo",
 "status": "implausible",
@@ -5262,8 +5262,8 @@
 "flag": "vyřazeno: -97.6 % vs medián ostatních shopů 11975 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5280,8 +5280,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5298,8 +5298,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "kupkolo",
 "status": "implausible",
@@ -5316,8 +5316,8 @@
 "flag": "ověřit variantu; vyřazeno: -62.8 % vs medián ostatních shopů 288 Kč – nejspíš jiný sortiment"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5334,8 +5334,8 @@
 "flag": "ověřit variantu"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5352,8 +5352,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5370,8 +5370,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5388,8 +5388,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5406,8 +5406,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "kupkolo",
 "status": "ok",
@@ -5424,8 +5424,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5442,8 +5442,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5460,8 +5460,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5478,8 +5478,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5496,8 +5496,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5514,8 +5514,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5532,8 +5532,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5550,8 +5550,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5568,8 +5568,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5586,8 +5586,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5604,8 +5604,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "kupkolo",
 "status": "not_found",
@@ -5622,8 +5622,8 @@
 "flag": ""
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-STBR",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5637,11 +5637,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-RD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5655,11 +5655,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5673,11 +5673,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-FC",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5691,11 +5691,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5709,11 +5709,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CS2",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5727,11 +5727,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-CN",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5745,11 +5745,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-105-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5763,11 +5763,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-STBR",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5781,11 +5781,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-RD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5799,11 +5799,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5817,11 +5817,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5835,11 +5835,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-FC-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5853,11 +5853,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CS",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5871,11 +5871,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-CN",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5889,11 +5889,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5907,11 +5907,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-ULT-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5925,11 +5925,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-STBR",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5943,11 +5943,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-RD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5961,11 +5961,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FD",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5979,11 +5979,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -5997,11 +5997,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-FC-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6015,11 +6015,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CS",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6033,11 +6033,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-CN",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6051,11 +6051,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6069,11 +6069,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-DA-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6087,11 +6087,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-BT-DN300",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6105,11 +6105,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-EW-EC300",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6123,11 +6123,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL800",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6141,11 +6141,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SH-X-RT-CL900",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6159,11 +6159,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6177,11 +6177,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6195,11 +6195,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6213,11 +6213,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6231,11 +6231,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6249,11 +6249,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-SET-PM",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6267,11 +6267,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-FORCE-D2-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6285,11 +6285,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RIVAL-D1-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6303,11 +6303,11 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 },
 {
-"date": "2026-12-06",
-"run_ts": "2026-12-06T12:57:02Z",
+"date": "2026-12-07",
+"run_ts": "2026-12-07T14:47:13Z",
 "sku_id": "SR-RED-D1-SET",
 "shop_id": "bike-eshop",
 "status": "not_found",
@@ -6321,7 +6321,7 @@
 "vat": 0.21,
 "availability": "unknown",
 "source": "",
-"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9090 B)"
+"flag": "shop nevrátil žádnou cenu – HTTP 451×82 („Bike-Eshop“, 9091 B)"
 }
 ]
 }
